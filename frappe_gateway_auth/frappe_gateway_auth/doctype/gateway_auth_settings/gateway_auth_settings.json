@@ -1,0 +1,65 @@
+{
+ "actions": [],
+ "creation": "2026-03-09 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "userprofile_url",
+  "column_break_1",
+  "user_id_header",
+  "section_break_roles",
+  "role_mapping"
+ ],
+ "fields": [
+  {
+   "fieldname": "userprofile_url",
+   "fieldtype": "Data",
+   "label": "User Profile URL",
+   "reqd": 1,
+   "description": "Internal URL of the /userprofile endpoint (e.g. http://userprofile-svc:8000/userprofile)"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "X-User-Id",
+   "fieldname": "user_id_header",
+   "fieldtype": "Data",
+   "label": "User ID Header",
+   "reqd": 1,
+   "description": "HTTP header name injected by the API gateway containing the user UUID"
+  },
+  {
+   "fieldname": "section_break_roles",
+   "fieldtype": "Section Break",
+   "label": "Role Mapping"
+  },
+  {
+   "fieldname": "role_mapping",
+   "fieldtype": "Table",
+   "label": "Role Mapping",
+   "options": "Gateway Role Mapping",
+   "description": "Map external role names to Frappe roles"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-09 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Frappe Gateway Auth",
+ "name": "Gateway Auth Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include frappe_gateway_auth *.css
+recursive-include frappe_gateway_auth *.csv
+recursive-include frappe_gateway_auth *.html
+recursive-include frappe_gateway_auth *.ico
+recursive-include frappe_gateway_auth *.js
+recursive-include frappe_gateway_auth *.json
+recursive-include frappe_gateway_auth *.md
+recursive-include frappe_gateway_auth *.png
+recursive-include frappe_gateway_auth *.py
+recursive-include frappe_gateway_auth *.svg
+recursive-include frappe_gateway_auth *.txt
+recursive-exclude frappe_gateway_auth *.pyc

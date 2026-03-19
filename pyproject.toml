@@ -1,0 +1,17 @@
+[project]
+name = "frappe_gateway_auth"
+authors = [
+    { name = "Amr", email = "amr@example.com" }
+]
+description = "Gateway authentication hook for Frappe apps behind an API gateway"
+requires-python = ">=3.10"
+readme = "README.md"
+version = "0.1.0"
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<=17.0.0-dev"
